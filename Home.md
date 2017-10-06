@@ -6,7 +6,7 @@ The Smooth app is designed to provide an optimized path of travel in San Francis
 
 ## Features
 
-* Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which match this criteria.
+* Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which meet this criteria.
 
 * Roads will have a safety ranking based on crime statistics from the city of San Francisco. This will allow users to plot routes which avoid unsafe areas of the city.
 
