@@ -8,7 +8,7 @@ The Smooth app is designed to provide an optimized path of travel in San Francis
 
 * Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which match this criteria.
 
-* Roads and/or neighborhoods will have a safety ranking based on crime statistics from the city of San Francisco. This will allow users to plot routes which avoid unsafe areas of the city.
+* Roads will have a safety ranking based on crime statistics from the city of San Francisco. This will allow users to plot routes which avoid unsafe areas of the city.
 
 * Daniel Fletcher's Road Network API contains data that treats every intersection within San Francisco as a node, with pathways between them represented as lines with the corresponding node IDs. Our team will add the additional data points of elevation and a safety rating to each node. The app will determine user preferences to weight the relative importance of safety and a flat route. Utilizing a variation of the Bellman-Ford algorithm, an optimum route will be determined and mapped to Google Maps.
 
