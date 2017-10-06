@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Smooth app is designed to provide an optimized path of travel in San Francisco. When plotting a route, users will be able to rank their priorities for the journey to choose a safe, scenic path with low changes in elevation. The app will collect user input and optimize future routes by incorporating the new data.
+The Smooth app is designed to provide an optimized path of travel in San Francisco. When plotting a route, users will be able to rank their priorities for the journey to choose a safe, efficient path with low changes in elevation. The app will collect user input and optimize future routes by incorporating the new data.
 
 ## Features
 
