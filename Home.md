@@ -81,9 +81,9 @@ This application will be built with the MERN stack, utilizing precompiled data t
 
 ## Weekend Accomplishments
 
-**Saturday:** Our group will determine the algorithm we will use to find the optimum route. We will decide how to relatively weight user preferences, and discuss practical application of the algorithm based on the data we have available. We will determine our method for ranking safety and elevation at each node and add that information to our dataset. Ideally, we will implement a basic version of our algorithm with visual cues so that we can see it an action.
+**Saturday:** We set up our React Native app, and educated ourselves on using this new technology. We also familiarized ourselves with the various APIs we are using to create our app. We created the wireframe and loading screen. We began compiling elevation and crime data, and parsed it based on relevance to our app. We determined the data structure of our database.
 
-**Sunday:** Our group will create a wireframe for our app with a sleek UI. We will setup the Rails backend and begin constructing our MVCs. We plan to do research on React Native, and choose the best method for using it with Google Maps. By the end of the day, we will have determined our milestones and delegated responsibility for each one. We will finish writing our proposal and submit it for review.
+**Sunday:** We added a map to our app and continued to educate ourselves on React Native. We made final decisions regarding the stack we will use for our project, and researched these new technologies to familiarize ourselves with them. We also drafted our proposal.
 
 ## Group Members and Work Breakdown
 
