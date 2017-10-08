@@ -17,7 +17,9 @@ The Smooth app is designed to provide an optimized path of travel in San Francis
 * Incorporate time data from crime statistics to avoid certain areas in day/night.
 * Users given the option to choose routes which take them past significant landmarks or points of interest.
 
-## Design Documents
+## Wireframe
+
+![Loading Screen](./images/loading_screen.png)
 
 ## Technologies & Technical Challenges
 
