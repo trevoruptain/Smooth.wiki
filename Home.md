@@ -4,7 +4,7 @@
 
 The Smooth app is designed to provide an optimized path of travel in San Francisco. When plotting a route, users will be able to rank their priorities for the journey to choose a safe, efficient path with low changes in elevation.
 
-When planning a trip with a service such as Google Maps, pedestrians and bikers may unwittingly travel across steep hills or through unsafe neighborhoods. By assigning a safety score to each intersection and calculating the change in altitude over each road, the Smooth app is designed to make travel more safe and pleasant for its users.
+When planning a trip with a service such as Google Maps, pedestrians and bikers may unwittingly travel across steep hills or through unsafe neighborhoods. By assigning a safety score to each intersection and calculating the change in altitude over each road, Smooth is designed to make travel more safe and pleasant for its users.
 
 ## Functionality & Minimum Viable Product
 
