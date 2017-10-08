@@ -66,15 +66,23 @@ The app will provide the following custom views:
 
 ## Technologies & Technical Challenges
 
-This application will be built in React Native, utilizing precompiled data from several APIs to determine an optimized route. The following is a summary of the technologies used in the app, along with their specific uses in our application:
+This application will be built with the MERN stack, utilizing precompiled data to determine an optimized route. The following is a summary of the technologies used in the app, along with their specific uses in our application:
+
+* [MongoDB](https://www.mongodb.com/)/[Express](https://expressjs.com/): The Mongo database will be used in our app to store data for each node and path. It allows us to store our data as JSON objects, and provides a simple interface for connecting our database with the run-time environment. Express sets the routes for data retrieval and is designed specifically to work with Node.js.
+
+* [Node](https://nodejs.org/en/): Node is a lightweight run-time environment which allows us to run JavaScript on the server.
 
 * [React Native](https://facebook.github.io/react-native/): This framework allows developers to build mobile apps using only JavaScript. This is perfect for Smooth, since the use case for our app is primarily on mobile. It also allows us to prototype quickly and iterate on our designs, with live updates on each of our teams' mobile devices.
 
-* [OpenStreetMaps API](http://wiki.openstreetmap.org/wiki/API): This intuitive, open-source API allows us to easily collect altitude data based on latitude and longitude.
+* [Road Network API](https://github.com/djfletcher/RoadNetworkAPI): Daniel Fletcher's Road Network API contains data that treats every intersection within San Francisco as a node, with paths between them represented as lines with the corresponding node IDs. Our team will add the additional data points of elevation change and a safety rating to each path. The app will determine user preferences to weight the relative importance of safety and a flat route. Utilizing a variation of Dijkstra's single-source, shortest path algorithm, an optimum route will be determined and return a set of waypoints along its path.
 
-* [Road Network API](https://github.com/djfletcher/RoadNetworkAPI): Daniel Fletcher's Road Network API contains data that treats every intersection within San Francisco as a node, with paths between them represented as lines with the corresponding node IDs. Our team will add the additional data points of elevation change and a safety rating to each path. The app will determine user preferences to weight the relative importance of safety and a flat route. Utilizing a variation of Dijkstra's single-source, shortest path algorithm, an optimum route will be determined and mapped to Google Maps.
+* [Google Maps API](https://developers.google.com/maps/): The Google Maps API was used to retrieve altitude data for each node based on latitude and longitude. We will also make a request to this API for each requested route, passing it the set of waypoints returned by our algorithm. This returns an ordered set of points along the route, which will be used to draw the route on our map with polylines.
 
-* [Google Maps API](https://developers.google.com/maps/): 
+### Specific Challenges:
+
+* Extrapolating crime data to the paths in a useful and meaningful way
+* Setting parameters for the algorithm which return a realistic path and limited number of waypoints
+* Drawing a path on our map using points returned from the Google Maps API
 
 ## Weekend Accomplishments
 
