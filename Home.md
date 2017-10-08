@@ -59,7 +59,7 @@ The app will provide the following custom views:
 
 ![Route](./images/route.png)
 
-### Crime Heat Map
+### Crime Heat Map (Bonus)
 
 ![Crime Heat Map](./images/heat_map.png)
 
