@@ -31,7 +31,6 @@ The app will provide the following custom views:
 * **Home Screen:** From the home screen, users can toggle a menu, enter an address, or select route preferences.
 * **Menu:** On the menu, users can set their default route options, get help using the app, or call for a ride using Uber or Lyft.
 * **Route Options:** From the route options component, users move sliders to weight their preferences for their route. They can also save the current configuration as a default for future trips.
-* **Select Route:** This screen is displayed when users choose to enter an address from the home screen. They can choose from a recent destination, enter a new address, or search local places, such as gas stations or restaurants.
 * **Route:** Once users have chosen their destination, they will be given an overview of their route, with time to destination and a custom message. From here, they can click on 'start' to be taken to Google Maps for live routing. They can click on the link in the custom message to get a ride. They can also toggle a heat map of crime along their route.
 * **Crime Heat Map (Bonus Feature):** Utilizing our precompiled crime data, users can view a heat map of criminal activity along their route.
 
@@ -50,10 +49,6 @@ The app will provide the following custom views:
 ### Route Options
 
 ![Route Options](./images/route_options.png)
-
-### Select Route
-
-![Select Route](./images/select_route.png)
 
 ### Route
 
