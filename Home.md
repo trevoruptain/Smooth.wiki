@@ -20,6 +20,14 @@ The Smooth app is designed to provide an optimized path of travel in San Francis
 ## Wireframe
 
 ![Loading Screen](./images/loading_screen.png)
+![Home Screen](./images/home_screen.png)
+![Menu](./images/menu.png)
+![Route Options](./images/route_options.png)
+![Loading Screen](./images/loading_screen.png)
+![Select Route](./images/select_route.png)
+![Route Overview](./images/route_overview.png)
+![Route](./images/route.png)
+![Crime Heat Map](./images/heat_map.png)
 
 ## Technologies & Technical Challenges
 
