@@ -21,6 +21,7 @@ At minimum, the app will satisfy the following criteria with adequate styling an
 
 - [ ] Incorporate option for scenic travel
 - [ ] Custom live travel view instead of opening Google Maps
+- [ ] Allow users to toggle a heat map of crime along their route
 - [ ] Add data from crime statistics to avoid specific areas based on time of day
 
 ## Wireframe
