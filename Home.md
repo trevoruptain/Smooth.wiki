@@ -22,7 +22,6 @@ At minimum, the app will satisfy the following criteria with adequate styling an
 - [ ] Incorporate option for scenic travel
 - [ ] Custom live travel view instead of opening Google Maps
 - [ ] Add data from crime statistics to avoid specific areas based on time of day
-- [ ] Addition of Node backend for user authentication and server-side script processing
 
 ## Wireframe
 
