@@ -1,4 +1,4 @@
-# Smooth Pre-Proposal
+# Smooth Proposal
 
 ## Overview
 
