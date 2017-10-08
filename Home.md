@@ -11,6 +11,7 @@ When planning a trip with a service such as Google Maps, pedestrians and bikers 
 At minimum, the app will satisfy the following criteria with adequate styling and smooth, bug-free navigation:
 
 - [ ] Mercury
+- [ ] Mercury
 
 * Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which meet this criteria.
 
