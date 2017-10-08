@@ -10,19 +10,18 @@ When planning a trip with a service such as Google Maps, pedestrians and bikers 
 
 At minimum, the app will satisfy the following criteria with adequate styling and smooth, bug-free navigation:
 
-- [ ] Mercury
-- [ ] Mercury
-
-* Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which meet this criteria.
-
-* Roads will have a safety ranking based on crime statistics from the city of San Francisco. This will allow users to plot routes which avoid unsafe areas of the city.
-
-* Daniel Fletcher's Road Network API contains data that treats every intersection within San Francisco as a node, with paths between them represented as lines with the corresponding node IDs. Our team will add the additional data points of elevation and a safety rating to each path. The app will determine user preferences to weight the relative importance of safety and a flat route. Utilizing a variation of Dijkstra's single-source, shortest path algorithm, an optimum route will be determined and mapped to Google Maps.
+- [ ] Ability to map optimized route based on safety
+- [ ] Ability to map optimized route based on changes in elevation
+- [ ] Option to set route preferences
+- [ ] Users given the ability to open a third-party transportation service
+- [ ] Demo website showcasing relevant app features
+- [ ] Production README
 
 ### Bonus Features
 
-* Incorporate time data from crime statistics to avoid certain areas in day/night.
-* Users given the option to choose routes which take them past significant landmarks or points of interest.
+- [ ] Incorporate option for scenic travel
+- [ ] Custom live travel view instead of opening Google Maps
+- [ ] Add data from crime statistics to avoid specific areas based on time of day
 
 ## Wireframe
 
@@ -65,6 +64,12 @@ The app will provide the following custom views:
 ![Crime Heat Map](./images/heat_map.png)
 
 ## Technologies & Technical Challenges
+
+* Users will be able to choose a walking or biking route that avoids steep hills. The app will use altitude data from the OpenStreetMaps API to determine routes which meet this criteria.
+
+* Roads will have a safety ranking based on crime statistics from the city of San Francisco. This will allow users to plot routes which avoid unsafe areas of the city.
+
+* Daniel Fletcher's Road Network API contains data that treats every intersection within San Francisco as a node, with paths between them represented as lines with the corresponding node IDs. Our team will add the additional data points of elevation and a safety rating to each path. The app will determine user preferences to weight the relative importance of safety and a flat route. Utilizing a variation of Dijkstra's single-source, shortest path algorithm, an optimum route will be determined and mapped to Google Maps.
 
 * [OpenStreetMaps API](http://wiki.openstreetmap.org/wiki/API)
 * [Google Maps API](https://developers.google.com/maps/)
