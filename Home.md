@@ -35,31 +35,31 @@ The app will provide the following custom views:
 * **Route:** Once users have chosen their destination, they will be given an overview of their route, with time to destination and a custom message. From here, they can click on 'start' to be taken to Google Maps for live routing. They can click on the link in the custom message to get a ride. They can also toggle a heat map of crime along their route.
 * **Crime Heat Map (Bonus Feature):** Utilizing our precompiled crime data, users can view a heat map of criminal activity along their route.
 
-* Loading Screen
+### Loading Screen
 
 ![Loading Screen](./images/loading_screen.png)
 
-* Home Screen
+### Home Screen
 
 ![Home Screen](./images/home_screen.png)
 
-* Menu
+### Menu
 
 ![Menu](./images/menu.png)
 
-* Route Options
+### Route Options
 
 ![Route Options](./images/route_options.png)
 
-* Select Route
+### Select Route
 
 ![Select Route](./images/select_route.png)
 
-* Route
+### Route
 
 ![Route](./images/route.png)
 
-* Crime Heat Map
+### Crime Heat Map
 
 ![Crime Heat Map](./images/heat_map.png)
 
