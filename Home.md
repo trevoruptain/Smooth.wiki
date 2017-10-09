@@ -120,7 +120,7 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 * Incorporate test data and ensure functionality
 * Render a basic home page on the app
 
-## Phase Two: Data (1 day)
+### Phase Two: Data (1 day)
 
 * Finish pre-compiling data with all factors included (elevation delta and safety rating)
 * Add data to backend
