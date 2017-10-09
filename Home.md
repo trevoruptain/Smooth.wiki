@@ -99,7 +99,7 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 
 * Owning usage of MongoDB and structuring the backend data
 * Responsiblity for parsing altitude data and adding it to the nodes
-* Connecting the backend algorithms to frontend usage
+* Connecting the backend algorithms to the frontend
 
 ### Trevor:
 
