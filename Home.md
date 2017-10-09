@@ -113,3 +113,30 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 * Determining the optimum multipliers for weighting user preferences against paths
 
 ## Implementation Timeline
+
+### Phase One: Backend (1 day)
+
+* Setup MongoDB, Express, and Node
+* Incorporate test data and ensure functionality
+* Render a basic home page on the app
+
+## Phase Two: Data (1 day)
+
+* Finish pre-compiling data with all factors included (elevation delta and safety rating)
+* Add data to backend
+* Make final determinations regarding the algorithm based on data structure
+
+### Phase Two: Algorithm (2 days)
+
+* Find and implement a JavaScript version of Dijkstra's algorithm
+* Modify the algorithm to account for user preference multipliers
+* Demonstrate functionality of algorithm by returning multiple routes through known areas
+* Create route options menu and connect it to algorithm
+
+### Phase Three: Frontend (2 days)
+
+* Implement usage of the Google Maps API
+* Create React components for every custom view
+* Implement route drawing feature
+
+### Phase Four: Finalization (1 day)
