@@ -23,6 +23,7 @@ At minimum, the app will satisfy the following criteria with adequate styling an
 - [ ] Custom live travel view instead of opening Google Maps
 - [ ] Allow users to toggle a heat map of crime along their route
 - [ ] Add data from crime statistics to avoid specific areas based on time of day
+- [ ] Transition to MERN stack
 
 ## Wireframe
 
@@ -97,8 +98,8 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 
 ### Dillon:
 
-* Owning usage of MongoDB and structuring the backend data
-* Responsiblity for parsing altitude data and adding it to the nodes
+* Owning usage of the backend data and structuring the database
+* Responsibility for parsing altitude data and adding it to the nodes
 * Connecting the backend algorithms to the frontend
 
 ### Trevor:
@@ -116,7 +117,7 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 
 ### Phase One: Backend (1 day)
 
-* Setup MongoDB, Express, and Node
+* Setup Rails backend
 * Incorporate test data and ensure functionality
 * Render a basic home page on the app
 
