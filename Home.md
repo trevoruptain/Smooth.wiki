@@ -138,5 +138,11 @@ Our group has three members: Alvin, Dillon, and Trevor. The following is a list 
 * Implement usage of the Google Maps API
 * Create React components for every custom view
 * Implement route drawing feature
+* Integrate third party services for calling a car
 
 ### Phase Four: Finalization (1 day)
+
+* Review design and optimize appearance/usability
+* Create production README
+* Create website for app
+* Work on bonus features with remaining time
