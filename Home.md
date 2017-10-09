@@ -89,25 +89,25 @@ This application will be built with the MERN stack, utilizing precompiled data t
 
 Our group has three members: Alvin, Dillon, and Trevor. The following is a list of their primary responsibilities on the Smooth app:
 
-*** Alvin:
+### Alvin:
 
 * Owning the backend of the app and setting up the MVCs
 * Parsing the crime data and extrapolating it to the nodes
 * Responsibility for understanding and implementing the Google Maps API
 
-*** Dillon:
+### Dillon:
 
 * Owning usage of MongoDB and structuring the backend data
 * Responsiblity for parsing altitude data and adding it to the nodes
 * Connecting the backend algorithms to frontend usage
 
-*** Trevor:
+### Trevor:
 
 * Owning design of the app, as well as frontend components and React Native
 * Mapping the routes with polylines and react-native-maps
 * Designing and building the app's website, and finalizing the README
 
-*** The entire group:
+### The entire group:
 
 * Understanding and implementing Dijkstra's algorithm for finding routes
 * Determining the optimum multipliers for weighting user preferences against paths
