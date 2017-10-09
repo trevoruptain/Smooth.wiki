@@ -62,11 +62,7 @@ The app will provide the following custom views:
 
 ## Technologies & Technical Challenges
 
-This application will be built with the MERN stack, utilizing precompiled data to determine an optimized route. The following is a summary of the technologies used in the app, along with their specific uses in our application:
-
-* [MongoDB](https://www.mongodb.com/)/[Express](https://expressjs.com/): The Mongo database will be used in our app to store data for each node and path. It allows us to store our data as JSON objects, and provides a simple interface for connecting our database with the run-time environment. Express sets the routes for data retrieval and is designed specifically to work with Node.js.
-
-* [Node](https://nodejs.org/en/): Node is a lightweight run-time environment which allows us to run JavaScript on the server.
+This application will be built on Rails using React Native, utilizing precompiled data to determine an optimized route. The following is a summary of the technologies used in the app, along with their specific uses in our application:
 
 * [React Native](https://facebook.github.io/react-native/): This framework allows developers to build mobile apps using only JavaScript. This is perfect for Smooth, since the use case for our app is primarily on mobile. It also allows us to prototype quickly and iterate on our designs, with live updates on each of our teams' mobile devices.
 
